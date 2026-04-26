@@ -5,7 +5,7 @@ Welcome to the official support page for Top100! If you are experiencing issues,
 ## Contact Us
 
 For all support inquiries, please reach out to us via email:  
-**top100dev@gmail.com**
+**support@top100trivia.com**
 
 When emailing support, please include your Top100 username and a brief description of the issue you are experiencing so we can assist you as quickly as possible.
 
